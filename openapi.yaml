@@ -35,7 +35,8 @@ paths:
           required: true
           description: >-
             The IATA code of the airport for which you want to get the
-            information (e.g., MCI)
+            information (e.g., MCI). A metropolitan city code such as NYC or LON
+            returns that city's airports
           example: MCI
       responses:
         '200':
