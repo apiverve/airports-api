@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/airports?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [iata] (required) - The IATA code of the airport for which you want to get the information (e.g., MCI)
+/// * [iata] (required) - The IATA code of the airport for which you want to get the information (e.g., MCI). A metropolitan city code such as NYC or LON returns that city's airports
 class AirportsClient {
   final String apiKey;
   final String baseUrl;
