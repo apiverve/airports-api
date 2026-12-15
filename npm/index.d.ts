@@ -37,6 +37,7 @@ declare module '@apiverve/airports' {
       tz:          null | string;
       countryName: null | string;
       utcOffset:   null | string;
+      isClosed:    boolean | null;
       cityInfo:    CityInfo;
   }
   
