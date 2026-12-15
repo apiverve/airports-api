@@ -68,6 +68,7 @@ class AirportsData {
   String? tz;
   String? countryName;
   String? utcOffset;
+  bool? isClosed;
   AirportsDataCityInfo? cityInfo;
 
   AirportsData({
@@ -83,6 +84,7 @@ class AirportsData {
     this.tz,
     this.countryName,
     this.utcOffset,
+    this.isClosed,
     this.cityInfo,
   });
 
@@ -99,6 +101,7 @@ class AirportsData {
       tz: json['tz'],
       countryName: json['country_name'],
       utcOffset: json['utc_offset'],
+      isClosed: json['isClosed'],
       cityInfo: json['city_info'] != null ? AirportsDataCityInfo.fromJson(json['city_info']) : null,
     );
 }

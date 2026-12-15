@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_airports: ^1.2.7
+  apiverve_airports: ^1.2.8
 ```
 
 Then run:
@@ -64,6 +64,7 @@ void main() async {
     "tz": "America/Chicago",
     "country_name": "United States",
     "utc_offset": "-06:00",
+    "isClosed": false,
     "city_info": {
       "name": "Kansas City",
       "altName": "",
