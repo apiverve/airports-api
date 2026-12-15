@@ -85,6 +85,7 @@ client = APIVerve::Airports::Client.new(
     "tz": "America/Chicago",
     "country_name": "United States",
     "utc_offset": "-06:00",
+    "isClosed": false,
     "city_info": {
       "name": "Kansas City",
       "altName": "",
