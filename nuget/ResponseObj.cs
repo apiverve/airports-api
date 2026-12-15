@@ -68,6 +68,9 @@ namespace APIVerve.API.AirportsLookup
         [JsonProperty("utc_offset")]
         public string UtcOffset { get; set; }
 
+        [JsonProperty("isClosed")]
+        public bool? IsClosed { get; set; }
+
         [JsonProperty("city_info")]
         public CityInfo CityInfo { get; set; }
     }
